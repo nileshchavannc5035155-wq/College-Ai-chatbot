@@ -1,0 +1,46 @@
+[
+  {
+    "id": "campus-facilities",
+    "category": "facilities",
+    "questionKeywords": ["library", "laboratory", "computer lab", "classroom", "auditorium", "campus facilities"],
+    "answer": "VIT describes a state-of-the-art, technology-enabled campus with modern learning infrastructure, laboratories and an auditorium. Department pages confirm well-equipped laboratories. Exact room availability and access rules should be checked with VIT.",
+    "sourceUrl": "https://vit.edu.in/student-life/",
+    "sourceName": "VIT Student Life",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "sports-culture",
+    "category": "facilities",
+    "questionKeywords": ["sports", "recreation", "culture", "art", "music", "student activities"],
+    "answer": "The official VIT Student Life page confirms sports, art and culture, extra-curricular activities, cultural events and student-focused infrastructure.",
+    "sourceUrl": "https://vit.edu.in/student-life/",
+    "sourceName": "VIT Student Life",
+    "academicYear": "Current website information",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "student-clubs",
+    "category": "facilities",
+    "questionKeywords": ["student club", "student clubs", "csea", "csi", "ieee", "acm", "gdg", "iste"],
+    "answer": "VIT lists student chapters and associations including CESA, ECSA, CSI, EESA, IEEE, ACM, ITSA, IETE, ETSA, BMESI, BMSA, MMSSA, MMSPB, GDG, VClub, FinTech and ISTE.",
+    "sourceUrl": "https://vit.edu.in/student-life/",
+    "sourceName": "VIT Student Life",
+    "academicYear": "Current website information",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "student-support",
+    "category": "student-support",
+    "questionKeywords": ["mentoring", "grievance", "student support", "innovation", "entrepreneurship", "research"],
+    "answer": "VIT describes digitally enabled learning, faculty mentoring, research, industry collaboration and innovation-focused student opportunities on its official pages. A complete grievance-redressal procedure is not summarized here.",
+    "sourceUrl": "https://vit.edu.in/about-us/",
+    "sourceName": "VIT Official About Us",
+    "academicYear": "Current website information",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "needs_review"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What are the college timings?",
+    "keywords": ["college timings", "class hours", "opening hours", "working hours"],
+    "answer": "College timings are not confirmed in the chatbot database. Please check the official VIT website or contact the college."
+  },
+  {
+    "question": "How can I apply for admission?",
+    "keywords": ["apply", "application", "admission", "join vit"],
+    "answer": "Use the official VIT admission page for the 2026-27 application forms and procedures: https://vit.edu.in/admissions/"
+  },
+  {
+    "question": "Which courses are available?",
+    "keywords": ["courses", "branches", "programmes", "departments"],
+    "answer": "VIT offers B.Tech, M.Tech, MMS and Ph.D. programmes. Ask for the specific course you want to study."
+  },
+  {
+    "question": "What is the Computer Engineering intake?",
+    "keywords": ["computer intake", "computer engineering seats", "cmpn intake"],
+    "answer": "The published undergraduate Computer Engineering intake is 180."
+  },
+  {
+    "question": "What is the Information Technology intake?",
+    "keywords": ["it intake", "information technology seats", "inft intake"],
+    "answer": "The published undergraduate Information Technology intake is 180."
+  },
+  {
+    "question": "How are examinations conducted?",
+    "keywords": ["exam", "examination", "test", "timetable"],
+    "answer": "Please use the official VIT Examination page for examination rules and timetables: https://vit.edu.in/examinations/"
+  },
+  {
+    "question": "Where is the library?",
+    "keywords": ["library", "books", "study"],
+    "answer": "VIT Student Life confirms library and campus learning facilities. Exact library timings are not currently verified."
+  },
+  {
+    "question": "Where is VIT located?",
+    "keywords": ["location", "address", "where", "wadala"],
+    "answer": "Vidyalankar Institute of Technology is located in Wadala (East), Mumbai, Maharashtra, India."
+  },
+  {
+    "question": "How can I contact VIT?",
+    "keywords": ["contact", "phone", "email", "telephone"],
+    "answer": "The main admission telephone number published on VIT pages is 022 24161126."
+  },
+  {
+    "question": "Are holidays announced?",
+    "keywords": ["holiday", "vacation", "calendar"],
+    "answer": "Check the official VIT academic activity calendar: https://vit.edu.in/academic/"
+  },
+  {
+    "question": "What is the attendance requirement?",
+    "keywords": ["attendance", "minimum attendance", "absent"],
+    "answer": "The current attendance requirement is not summarized in the chatbot database. Please use the official VIT examination rules."
+  },
+  {
+    "question": "How do I get a student ID card?",
+    "keywords": ["student id", "identity card", "id card"],
+    "answer": "Student ID card procedures are not currently verified. Please contact the VIT administration or admission office."
+  },
+  {
+    "question": "Are scholarships available?",
+    "keywords": ["scholarship", "freeship", "financial aid", "ews", "tfws"],
+    "answer": "Scholarship, freeship and government assistance information is not currently summarized. Eligibility must be checked from official VIT and government documents."
+  },
+  {
+    "question": "What sports facilities are available?",
+    "keywords": ["sports", "games", "recreation", "gym"],
+    "answer": "VIT officially describes sports and recreation facilities. Exact gym and equipment details are not currently verified."
+  },
+  {
+    "question": "Does VIT provide placement assistance?",
+    "keywords": ["placement", "job", "career", "campus placement"],
+    "answer": "VIT has a Training and Placement Cell and describes recruitment preparation and industry connections. Placement is not guaranteed."
+  },
+  {
+    "question": "What documents are required for admission?",
+    "keywords": ["documents", "marksheet", "certificate", "identity proof"],
+    "answer": "Exact documents depend on route and category. Use the official 2026-27 VIT admission procedure and notice."
+  },
+  {
+    "question": "Is a hostel available?",
+    "keywords": ["hostel", "accommodation", "residence"],
+    "answer": "Official hostel availability and fees are not verified in the chatbot database. Please contact VIT for confirmation."
+  },
+  {
+    "question": "Is transportation available?",
+    "keywords": ["transport", "bus", "bus route"],
+    "answer": "Official transport routes, timings and fees are not verified. Please contact VIT for confirmation."
+  },
+  {
+    "question": "What is the academic calendar?",
+    "keywords": ["academic calendar", "activity calendar", "semester dates"],
+    "answer": "The official 2026-27 academic activity calendar is available at: https://vit.edu.in/wp-content/uploads/2026/10/ActivityCalendar_Odd-Semester_2026-27_Final_Website.pdf"
+  },
+  {
+    "question": "What is VIT's highest placement package?",
+    "keywords": ["highest package", "placement package", "highest salary"],
+    "answer": "VIT's official homepage reports a 27 LPA highest package for the 2026 batch. This is institute-published information, not a guarantee."
+  }
+]

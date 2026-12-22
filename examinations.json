@@ -1,0 +1,24 @@
+[
+  {
+    "id": "examination-overview",
+    "category": "examinations",
+    "questionKeywords": ["exam", "examination", "exam notice", "result", "autonomous examination"],
+    "answer": "VIT publishes undergraduate examination rules, timetables and notices on its official Examination page. Because rules change by year and course, please open the official 2025 rules or the current timetable for the exact information.",
+    "sourceUrl": "https://vit.edu.in/examinations/",
+    "sourceName": "VIT Examination Page",
+    "academicYear": "2025-26 and 2026-27 documents",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "academic-calendar",
+    "category": "academic-calendar",
+    "questionKeywords": ["academic calendar", "activity calendar", "holiday", "semester calendar"],
+    "answer": "The official 2026-27 odd-semester academic activity calendar is linked from the VIT Academics page.",
+    "sourceUrl": "https://vit.edu.in/wp-content/uploads/2026/10/ActivityCalendar_Odd-Semester_2026-27_Final_Website.pdf",
+    "sourceName": "VIT 2026-27 Academic Activity Calendar",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  }
+]

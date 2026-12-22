@@ -1,0 +1,46 @@
+[
+  {
+    "id": "btech-fees-2026-27",
+    "category": "fees",
+    "questionKeywords": ["btech fee", "b tech fee", "computer engineering fee", "it fee", "course fee", "cap fee", "institute quota fee"],
+    "answer": "Official 2026-27 fee PDFs are available for CAP and Institute Quota/ACAP admissions, but exact amounts are not safely summarized in this chatbot. Open the official document because fees can differ by course and admission route.",
+    "sourceUrl": "https://vit.edu.in/admission-engineering-ug/",
+    "sourceName": "VIT 2026-27 UG Admission and Fee Documents",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "dse-fees-2026-27",
+    "category": "fees",
+    "questionKeywords": ["dse fee", "direct second year fee", "lateral entry fee"],
+    "answer": "Official 2026-27 Direct Second Year fee documents are available for ACAP and CAP routes, but exact amounts are not safely summarized here.",
+    "sourceUrl": "https://vit.edu.in/admission-engineering-lateral-entry/",
+    "sourceName": "VIT 2026-27 DSE Admission Fee Documents",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "mtech-fees-2026-27",
+    "category": "fees",
+    "questionKeywords": ["mtech fee", "m tech fee", "postgraduate fee"],
+    "answer": "An official 2026-27 M.Tech CAP fee structure is published on the M.Tech admission page, but exact amounts are not summarized in this chatbot.",
+    "sourceUrl": "https://vit.edu.in/admission-engineering-pg/",
+    "sourceName": "VIT 2026-27 M.Tech Admission",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "mms-fees-2026-27",
+    "category": "fees",
+    "questionKeywords": ["mms fee", "management fee", "mms fees"],
+    "answer": "Official 2026-27 MMS documents include ACAP/IL fee notices and a CAP documents and fee structure notice. Exact amounts are not summarized in this chatbot.",
+    "sourceUrl": "https://vit.edu.in/admission-mms/",
+    "sourceName": "VIT 2026-27 MMS Admission",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "needs_review"
+  }
+]

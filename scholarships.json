@@ -1,0 +1,13 @@
+[
+  {
+    "id": "scholarships-overview",
+    "category": "scholarships",
+    "questionKeywords": ["scholarship", "freeship", "ews", "tfws", "financial assistance", "government scholarship"],
+    "answer": "Official scholarship and freeship information is not currently summarized in the chatbot database. Eligibility for EWS, TFWS and government financial assistance must be checked from official VIT notices and government rules.",
+    "sourceUrl": "https://vit.edu.in/admissions/",
+    "sourceName": "VIT Admissions",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "unavailable"
+  }
+]

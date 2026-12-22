@@ -1,0 +1,68 @@
+[
+  {
+    "id": "source-home",
+    "sourceName": "VIT Official Website",
+    "sourceUrl": "https://vit.edu.in/",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "id": "source-about",
+    "sourceName": "VIT About Us",
+    "sourceUrl": "https://vit.edu.in/about-us/",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "id": "source-academics",
+    "sourceName": "VIT Academics",
+    "sourceUrl": "https://vit.edu.in/academic/",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "id": "source-admissions",
+    "sourceName": "VIT Admissions",
+    "sourceUrl": "https://vit.edu.in/admissions/",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "id": "source-ug-admissions",
+    "sourceName": "VIT 2026-27 UG Admissions",
+    "sourceUrl": "https://vit.edu.in/admission-engineering-ug/",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "id": "source-dse-admissions",
+    "sourceName": "VIT Direct Second Year Admissions",
+    "sourceUrl": "https://vit.edu.in/admission-engineering-lateral-entry/",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "id": "source-mtech-admissions",
+    "sourceName": "VIT M.Tech Admissions",
+    "sourceUrl": "https://vit.edu.in/admission-engineering-pg/",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "id": "source-mms-admissions",
+    "sourceName": "VIT MMS Admissions",
+    "sourceUrl": "https://vit.edu.in/admission-mms/",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "id": "source-placements",
+    "sourceName": "VIT Placements",
+    "sourceUrl": "https://vit.edu.in/placement/",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "id": "source-student-life",
+    "sourceName": "VIT Student Life",
+    "sourceUrl": "https://vit.edu.in/student-life/",
+    "lastVerified": "2026-12-22"
+  },
+  {
+    "id": "source-examinations",
+    "sourceName": "VIT Examinations",
+    "sourceUrl": "https://vit.edu.in/examinations/",
+    "lastVerified": "2026-12-22"
+  }
+]

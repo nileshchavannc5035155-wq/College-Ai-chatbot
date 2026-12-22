@@ -1,0 +1,25 @@
+.git
+.gitignore
+.vscode
+.idea
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Temporary and system files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Dependency and build directories
+node_modules/
+dist/
+build/
+coverage/
+.cache/

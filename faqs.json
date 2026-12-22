@@ -1,0 +1,38 @@
+[
+  {
+    "id": "vit-about",
+    "category": "college",
+    "question": "What is VIT?",
+    "questionKeywords": ["what is vit", "tell me about vit", "about college", "vidyalankar institute"],
+    "answer": "Vidyalankar Institute of Technology is an autonomous institute in Wadala (East), Mumbai, established in 1999. It is affiliated to the University of Mumbai and is NAAC A+ accredited.",
+    "sourceUrl": "https://vit.edu.in/about-us/",
+    "sourceName": "VIT Official About Us",
+    "academicYear": "Current website information",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "vit-courses",
+    "category": "courses",
+    "question": "Which courses are available?",
+    "questionKeywords": ["courses available", "which courses", "programmes", "branches", "departments"],
+    "answer": "VIT offers undergraduate B.Tech programmes, M.Tech programmes, Master of Management Studies and Ph.D. programmes.",
+    "sourceUrl": "https://vit.edu.in/academic/",
+    "sourceName": "VIT Academics",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "vit-timing",
+    "category": "college",
+    "question": "What are the college timings?",
+    "questionKeywords": ["college timings", "class hours", "opening hours", "working hours"],
+    "answer": "Official daily college timings are not confirmed in the chatbot database. Please check the official VIT website or contact the admission office.",
+    "sourceUrl": "https://vit.edu.in/",
+    "sourceName": "VIT Official Website",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "unavailable"
+  }
+]

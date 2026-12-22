@@ -1,0 +1,68 @@
+[
+  {
+    "id": "main-contact",
+    "category": "contact",
+    "questionKeywords": ["contact", "phone", "telephone", "college number", "contact v it"],
+    "answer": "Main admission telephone numbers published on official VIT admission pages include 022 24161126. Admission enquiry numbers vary by programme.",
+    "sourceUrl": "https://vit.edu.in/admission-engineering-ug/",
+    "sourceName": "VIT UG Engineering Admission Page",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "btech-admission-contact",
+    "category": "contact",
+    "questionKeywords": ["b tech admission contact", "ug admission enquiry", "first year contact"],
+    "answer": "For UG Engineering admission enquiries, the official 2026-27 page lists 8657035173 / 022 24161126.",
+    "sourceUrl": "https://vit.edu.in/admission-engineering-ug/",
+    "sourceName": "VIT UG Engineering Admissions",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "dse-admission-contact",
+    "category": "contact",
+    "questionKeywords": ["dse contact", "direct second year contact", "lateral entry contact"],
+    "answer": "For Direct Second Year Engineering admission enquiries, the official 2026-27 page lists 9321130448 / 022 24161126.",
+    "sourceUrl": "https://vit.edu.in/admission-engineering-lateral-entry/",
+    "sourceName": "VIT Direct Second Year Admission",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "mtech-admission-contact",
+    "category": "contact",
+    "questionKeywords": ["m tech admission contact", "mtech enquiry", "postgraduate enquiry"],
+    "answer": "For M.Tech admission enquiries, the official 2026-27 page lists 9029809011 / 022 24161126.",
+    "sourceUrl": "https://vit.edu.in/admission-engineering-pg/",
+    "sourceName": "VIT M.Tech Admissions",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "mms-admission-contact",
+    "category": "contact",
+    "questionKeywords": ["mms admission contact", "mms enquiry", "management enquiry"],
+    "answer": "For MMS admission enquiries, the official 2026-27 page lists Prof. Jay Bhatt at +91 9821222513.",
+    "sourceUrl": "https://vit.edu.in/admission-mms/",
+    "sourceName": "VIT MMS Admissions",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "computer-department-contact",
+    "category": "contact",
+    "questionKeywords": ["computer department email", "cmpn hod", "computer hod"],
+    "answer": "The Computer Engineering department page identifies Dr. Ravindra Sangle as Head of Department and lists hod.cmpn@vit.edu.in.",
+    "sourceUrl": "https://vit.edu.in/computer-engineering-copycopy-2/",
+    "sourceName": "VIT Computer Engineering Department",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  }
+]

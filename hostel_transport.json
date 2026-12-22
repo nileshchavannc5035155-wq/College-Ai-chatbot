@@ -1,0 +1,24 @@
+[
+  {
+    "id": "hostel-information",
+    "category": "hostel",
+    "questionKeywords": ["hostel", "hostel facility", "boys hostel", "girls hostel", "accommodation"],
+    "answer": "Official hostel availability, fees, rooms and facilities are not currently verified in the chatbot database. Please contact the college through the official contact information for confirmation.",
+    "sourceUrl": "https://vit.edu.in/",
+    "sourceName": "VIT Official Website",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "unavailable"
+  },
+  {
+    "id": "transportation-information",
+    "category": "transport",
+    "questionKeywords": ["transport", "college bus", "bus", "bus routes", "transportation"],
+    "answer": "Official transportation routes, stops, timings and fees are not currently verified in the chatbot database. Please contact the college for current transportation information.",
+    "sourceUrl": "https://vit.edu.in/",
+    "sourceName": "VIT Official Website",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "unavailable"
+  }
+]

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CollegeMate - Vidyalankar Institute of Technology college information chatbot.">
+  <title>CollegeMate – Vidyalankar Institute of Technology</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="nav-content">
+      <a class="brand" href="./" aria-label="CollegeMate home">
+        <span class="brand-icon" aria-hidden="true">CM</span>
+        <span>CollegeMate <small>• VIT Mumbai</small></span>
+      </a>
+      <span class="nav-status"><span class="status-dot"></span> Online</span>
+    </div>
+  </nav>
+
+  <main class="page">
+    <section class="chat-card" aria-label="College FAQ chatbot">
+      <header class="chat-header">
+        <div class="bot-avatar" aria-hidden="true">CM</div>
+        <div>
+          <h1>CollegeMate</h1>
+          <p>Vidyalankar Institute of Technology</p>
+        </div>
+        <button id="clearChatButton" class="clear-button" type="button" title="Clear chat">
+          Clear chat
+        </button>
+      </header>
+
+      <nav class="category-navigation" aria-label="Quick-access categories">
+        <button type="button" class="category-button" data-category="About College">About College</button>
+        <button type="button" class="category-button" data-category="Courses">Courses</button>
+        <button type="button" class="category-button" data-category="Admissions">Admissions</button>
+        <button type="button" class="category-button" data-category="Cutoffs">Cutoffs</button>
+        <button type="button" class="category-button" data-category="Fees">Fees</button>
+        <button type="button" class="category-button" data-category="Placements">Placements</button>
+        <button type="button" class="category-button" data-category="Facilities">Facilities</button>
+        <button type="button" class="category-button" data-category="Scholarships">Scholarships</button>
+        <button type="button" class="category-button" data-category="Contact">Contact</button>
+      </nav>
+
+      <div id="chatMessages" class="chat-messages" role="log" aria-live="polite" aria-label="Chat messages"></div>
+
+      <div class="suggestions-area">
+        <p class="suggestions-title">Try a question:</p>
+        <div id="suggestedQuestions" class="suggested-questions" aria-label="Suggested questions">
+          <span class="loading-suggestions">Loading questions...</span>
+        </div>
+      </div>
+
+      <form id="chatForm" class="chat-form" autocomplete="off">
+        <label class="sr-only" for="messageInput">Type your question</label>
+        <input id="messageInput" type="text" placeholder="Type your question here..." maxlength="300">
+        <button id="sendButton" type="submit" aria-label="Send message">
+          Send
+          <span aria-hidden="true">➤</span>
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>CollegeMate – College Information Chatbot <span aria-hidden="true">•</span> HTML, CSS, JavaScript &amp; JSON</p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

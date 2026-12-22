@@ -68,15 +68,97 @@ The project does not invent cutoff marks, fee amounts, scholarship eligibility o
 5. Right-click and choose **Open with Live Server**.
 6. Use the browser address shown by Live Server.
 
-Live Server is required because `fetch()` loads local JSON files.
+GitHub Pages or a local HTTP server is required because `fetch()` loads local JSON files.
 
 GitHub Pages compatibility:
 
-1. Upload the project to a GitHub repository.
-2. Open repository Settings.
-3. Open Pages.
-4. Choose the main branch and `/ (root)`.
-5. Save and wait for GitHub to publish the site.
+1. Ensure `index.html` is in the repository root.
+2. Commit and push `index.html`, `style.css`, `script.js` and every JSON file.
+3. Open repository Settings.
+4. Open Pages.
+5. Choose the `main` branch and `/ (root)`.
+6. Save and wait for GitHub to publish the site.
+7. Open `https://nileshchavannc5035155-wq.github.io/College-Ai-chatbot/`.
+
+## Run with Docker
+
+Docker packages the existing HTML, CSS, JavaScript and JSON files using the
+`nginx:alpine` web server. No API key or paid service is required.
+
+### Requirements
+
+- Docker Desktop or Docker Engine
+- Docker Compose
+
+### Build and run
+
+From the project directory (`FAQ_Chatbot`), run:
+
+```bash
+docker compose up --build
+```
+
+Open **http://localhost:8080** in a browser. Docker Compose maps host port
+8080 to nginx port 80.
+
+To build and start the application in the background:
+
+```bash
+docker compose up --build -d
+```
+
+### Stop
+
+Stop the running containers while keeping the Docker setup:
+
+```bash
+docker compose stop
+```
+
+Stop and remove the containers and Compose network:
+
+```bash
+docker compose down
+```
+
+Restart the stopped service with:
+
+```bash
+docker compose start
+```
+
+### Build only
+
+To build the Docker image without starting it:
+
+```bash
+docker build -t collegemate .
+```
+
+The Compose service is named `collegemate`. If Docker Desktop is running, you
+can also start or stop it from the Containers view.
+
+### Share the application
+
+The application can be shared locally with anyone who can reach your computer
+by opening `http://<your-computer-IP>:8080`, with your firewall allowing port
+8080.
+
+To share a Docker image with someone, export it to a portable archive:
+
+```bash
+docker save -o collegemate.tar collegemate
+```
+
+The recipient can load it with:
+
+```bash
+docker load -i collegemate.tar
+docker run --name collegemate -p 8080:80 collegemate
+```
+
+Do not push this image to Docker Hub unless you explicitly confirm it. Docker
+Hub publishing requires a Docker Hub account and is a separate, optional step.
 
 ## Updating Information
 

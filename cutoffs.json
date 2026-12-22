@@ -1,0 +1,13 @@
+[
+  {
+    "id": "cutoff-unavailable",
+    "category": "cutoffs",
+    "questionKeywords": ["cutoff", "cut off", "closing percentile", "closing rank", "merit", "previous year cutoff", "cap cutoff"],
+    "answer": "Official cutoff information is not currently available in the chatbot database. Please check the official admission website.",
+    "sourceUrl": "https://vit.edu.in/admission-engineering-ug/",
+    "sourceName": "VIT UG Engineering Admissions",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "unavailable"
+  }
+]

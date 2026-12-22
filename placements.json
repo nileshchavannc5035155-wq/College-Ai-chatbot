@@ -1,0 +1,46 @@
+[
+  {
+    "id": "placement-overview-2026",
+    "category": "placements",
+    "questionKeywords": ["placement", "highest package", "average package", "placement percentage", "companies", "placement statistics"],
+    "answer": "For the 2026 batch, VIT's official homepage reports a 27 LPA highest package, 5.8 LPA average package, and 100+ companies on campus. It reports 80% average placement over four years. These are institute-published claims and do not guarantee placement or salary.",
+    "sourceUrl": "https://vit.edu.in/",
+    "sourceName": "VIT Official Homepage",
+    "academicYear": "2026 batch",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "internships-2026",
+    "category": "placements",
+    "questionKeywords": ["internship", "internships", "internship offers", "summer internship"],
+    "answer": "For the 2026 batch, VIT's official homepage reports 300+ connected companies and 1023 internship offers, with a highest stipend of 1.5 LPA. The page identifies these as 2026 batch figures.",
+    "sourceUrl": "https://vit.edu.in/",
+    "sourceName": "VIT Official Homepage",
+    "academicYear": "2026 batch",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "placement-support",
+    "category": "placements",
+    "questionKeywords": ["placement training", "training and placement", "placement department", "career counselling"],
+    "answer": "VIT describes a Training and Placement Cell that provides recruitment preparation and maintains industry connections. The official placement page mentions internships, industrial visits, guest lectures, conferences and workshops.",
+    "sourceUrl": "https://vit.edu.in/placement/",
+    "sourceName": "VIT Placement Page",
+    "academicYear": "Current website information",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "placement-companies",
+    "category": "placements",
+    "questionKeywords": ["visiting companies", "recruiters", "which companies visit", "company names"],
+    "answer": "VIT publishes recruiters and placement logos on its official website, including companies such as TCS, Infosys, Capgemini, Barclays, Jaro Education and Seclore among others. The list may change and the complete verified current list should be checked on the placement page.",
+    "sourceUrl": "https://vit.edu.in/placement/",
+    "sourceName": "VIT Placement Page",
+    "academicYear": "Website information",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "needs_review"
+  }
+]

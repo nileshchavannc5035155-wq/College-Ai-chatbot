@@ -1,0 +1,79 @@
+[
+  {
+    "id": "ug-engineering-admission",
+    "category": "admissions",
+    "questionKeywords": ["admission", "btech admission", "first year engineering", "how to get admission", "application process"],
+    "answer": "For B.Tech first-year admission in 2026-27, VIT provides separate CAP, Institute Quota and ACAP routes. Use the official UG admission page for the application form, SOP, vacancy notice, merit list and fee structure.",
+    "sourceUrl": "https://vit.edu.in/admission-engineering-ug/",
+    "sourceName": "VIT UG Engineering Admissions",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "dse-admission",
+    "category": "admissions",
+    "questionKeywords": ["direct second year", "dse", "lateral entry", "diploma admission"],
+    "answer": "VIT publishes Direct Second Year Engineering admissions for B.Tech courses under Against CAP and CAP routes for 2026-27. The official page contains application forms, fees, schedules, vacancies and merit lists.",
+    "sourceUrl": "https://vit.edu.in/admission-engineering-lateral-entry/",
+    "sourceName": "VIT Direct Second Year Admission",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "entrance-exams",
+    "category": "admissions",
+    "questionKeywords": ["mht cet", "jee", "entrance exam", "cet", "jee main"],
+    "answer": "The official 2026-27 UG admission page lists MHT-CET and All-India/JEE-related candidate categories, but the exact eligibility and score rules are not summarized in the chatbot database. Please use the official CAP procedure and admission notice.",
+    "sourceUrl": "https://vit.edu.in/wp-content/uploads/2026/07/CAP-Admission-2026-27.pdf",
+    "sourceName": "VIT Official CAP Admission Procedure",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "documents-required",
+    "category": "admissions",
+    "questionKeywords": ["required documents", "documents needed", "marksheet", "transfer certificate", "admission documents"],
+    "answer": "The exact document list depends on admission route and candidate category. VIT links official documents and CAP requirements on the admissions pages. Commonly used admission records include academic marksheets, identity proof and category or allotment documents if applicable, but these must be confirmed in the current official notice.",
+    "sourceUrl": "https://vit.edu.in/admission-engineering-ug/",
+    "sourceName": "VIT UG Engineering Admission",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "needs_review"
+  },
+  {
+    "id": "institute-cap-acap",
+    "category": "admissions",
+    "questionKeywords": ["institute quota", "iq", "acap", "against cap", "cap round", "counselling"],
+    "answer": "VIT separates Centralized Admission Process (CAP) admissions from Institute Quota and Against CAP (ACAP) admissions. The official page should be checked for the current vacancies, merit lists, schedule and SOP.",
+    "sourceUrl": "https://vit.edu.in/admission-engineering-ug/",
+    "sourceName": "VIT UG Engineering Admission",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "mtech-admission",
+    "category": "admissions",
+    "questionKeywords": ["mtech admission", "pg engineering admission", "postgraduate admission"],
+    "answer": "VIT provides 2026-27 M.Tech Institute-Level/ACAP and CAP admission information, including application, vacancies, activity schedule and merit list.",
+    "sourceUrl": "https://vit.edu.in/admission-engineering-pg/",
+    "sourceName": "VIT M.Tech Admissions",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "mms-admission",
+    "category": "admissions",
+    "questionKeywords": ["mms admission", "management admission", "mms application"],
+    "answer": "VIT provides 2026-27 MMS Institute Quota/ACAP and CAP admission information. Use the official MMS admission page for forms, notices, schedules, merit lists and fees.",
+    "sourceUrl": "https://vit.edu.in/admission-mms/",
+    "sourceName": "VIT MMS Admissions",
+    "academicYear": "2026-27",
+    "lastVerified": "2026-12-22",
+    "verificationStatus": "verified"
+  }
+]
